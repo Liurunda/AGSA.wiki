@@ -7,3 +7,5 @@ AGSA是智能体游戏标准协会(AI Game Standard Association, or Ai Gugu Stan
 对项目理解的要求是，能够描述平台注册用户、游戏提供者等角色在使用时的端到端行为
 
 可以试着编辑这个页面
+
+好像可以编辑这个页面了
